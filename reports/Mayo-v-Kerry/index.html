@@ -1747,11 +1747,11 @@ function renderStatic(M,flip){
     return '<div class="bfly">'+head+'<svg viewBox="0 0 940 '+svgH+'" class="bflysvg" role="img" aria-label="Conversion from possessions to points; tap a stage to break it down">'+p.join('')+'</svg></div>';
   }
 
-  /* WHY THE MATCH WAS WON — decisive strip (v2) */
+  /* HOW THE MATCH WAS WON — decisive strip (v2) */
   function sgn1(v){return (v>=0?'+':'')+f1(v);}
   var h1last=(function(){var last=null;(M.poss||[]).forEach(function(r){if(r.half===1)last=r;});return last;})();
   function htFor(T){if(!h1last)return null;return (T.name===M.A.name)?notation(h1last.gAg,h1last.gAp):notation(h1last.gBg,h1last.gBp);}
-  H+='<div class="whyhead"'+ED+'>Why the match was won</div>';
+  H+='<div class="whyhead"'+ED+'>How the match was won</div>';
   H+='<p class="lead"'+ED+'>From the ball to the scoreboard: each colour-coded rate turns the bar above into the one below, and the <b>+</b> marks show who led at each stage. <b>Tap any stage</b> to break it down underneath.</p>';
   H+=butterfly();
   /* integrated flow panel — driven by tapping the butterfly stages above */
