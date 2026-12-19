@@ -1,4 +1,18 @@
-[
+[  
+   {
+    "title": "Mayo v Kerry",
+    "sport": "Gaelic Football",
+    "level": "Senior",
+    "competition": "All-Ireland Final 2026",
+    "date": "26 July 2026",
+    "summary": "Match analysis",
+    "url": "/reports/Mayo-v-Kerry/",
+    "homeTeam": "Mayo",
+    "awayTeam": "Kerry",
+    "homeScore": "1-20",
+    "awayScore": "1-17",
+    "winner": "home"
+  },
    {
     "title": "Mayo v Louth",
     "sport": "Gaelic Football",
